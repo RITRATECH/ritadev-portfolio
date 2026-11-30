@@ -56,7 +56,7 @@ export default function Achievements() {
           {achievements.map((achievement) => (
             <article
               key={achievement.number}
-              className="group relative overflow-hidden rounded-2xl border border-white/10 bg-white/[0.02] p-8 transition-all duration-300 hover:-translate-y-1 hover:border-cyan-400/30"
+              className="group relative overflow-hidden rounded-2xl border border-white/10 bg-white/[0.02] p-8 transition-all duration-300 hover:-translate-y-1 hover:border-cyan-400/40 hover:bg-white/[0.04] active:border-cyan-400/60 active:bg-cyan-400/[0.06]"
             >
               {/* Glow */}
               <div className="pointer-events-none absolute -right-20 -top-20 h-48 w-48 rounded-full bg-cyan-400/[0.04] blur-3xl transition-all group-hover:bg-cyan-400/[0.08]" />
@@ -72,7 +72,7 @@ export default function Achievements() {
                   </span>
                 </div>
 
-                <h3 className="text-xl font-semibold leading-8 text-white">
+                <h3 className="text-xl font-semibold leading-8 text-white transition-colors duration-300 group-hover:text-cyan-400 group-active:text-cyan-400">
                   {achievement.title}
                 </h3>
 
@@ -85,7 +85,7 @@ export default function Achievements() {
                 </p>
 
                 <div className="mt-8 border-t border-white/10 pt-6">
-                  <p className="text-3xl font-bold tracking-tight text-white">
+                  <p className="text-3xl font-bold tracking-tight text-white transition-colors duration-300 group-hover:text-cyan-400 group-active:text-cyan-400">
                     {achievement.highlight}
                   </p>
 

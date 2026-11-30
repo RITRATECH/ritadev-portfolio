@@ -9,6 +9,7 @@ const navLinks = [
   { name: "About", href: "#about" },
   { name: "Skills", href: "#skills" },
   { name: "Projects", href: "#projects" },
+  { name: "Blog", href: "#blog" },
   { name: "Achievements", href: "#achievements" },
   { name: "Experience", href: "#experience" },
   { name: "Services", href: "#services" },
@@ -53,20 +54,20 @@ export default function Navbar() {
         {/* Contact Button */}
         <Link
           href="#contact"
-          className="rounded-full border border-cyan-400/30 bg-cyan-400/10 px-5 py-2.5 text-sm font-medium text-cyan-400 transition-all duration-300 hover:bg-cyan-400 hover:text-black"
+          className="hidden rounded-full border border-cyan-400/30 bg-cyan-400/10 px-5 py-2.5 text-sm font-medium text-cyan-400 transition-all duration-300 hover:bg-cyan-400 hover:text-black md:block"
         >
           Let&apos;s Talk ↗
         </Link>
         {/* Mobile Navigation */}
         {isMenuOpen && (
-          <div className="border-t border-white/10 bg-black/95 px-6 py-6 md:hidden">
+          <div className="absolute left-0 right-0 top-20 border-t border-white/10 bg-black/95 px-6 py-6 md:hidden">
             <div className="flex flex-col gap-5">
               {navLinks.map((link) => (
                 <Link
                   key={link.name}
                   href={link.href}
                   onClick={() => setIsMenuOpen(false)}
-                  className="text-sm text-gray-400 transition-colors hover:text-cyan-400"
+                  className="block rounded-lg border border-transparent px-3 py-3 text-sm text-gray-400 transition-all duration-300 hover:border-cyan-400/40 hover:bg-cyan-400/5 hover:text-cyan-400 active:border-cyan-400/60 active:bg-cyan-400/10 active:text-cyan-400"
                 >
                   {link.name}
                 </Link>

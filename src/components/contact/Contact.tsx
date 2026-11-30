@@ -20,7 +20,7 @@ export default function Contact() {
   return (
     <section id="contact" className="px-6 py-32">
       <div className="mx-auto max-w-7xl">
-        <div className="rounded-3xl border border-white/10 bg-white/[0.02] p-8 md:p-16">
+        <div className="group rounded-3xl border border-white/10 bg-white/[0.02] p-8 transition-all duration-300 hover:border-cyan-400/30 active:border-cyan-400/50 md:p-16">
           <p className="mb-5 text-sm font-medium uppercase tracking-[0.3em] text-cyan-400">
             Get In Touch
           </p>
@@ -43,12 +43,12 @@ export default function Contact() {
                 href={contact.href}
                 target={contact.label !== "Email" ? "_blank" : undefined}
                 rel="noopener noreferrer"
-                className="rounded-xl border border-white/10 bg-black/30 p-5 transition-all duration-300 hover:border-cyan-400/40 hover:bg-cyan-400/[0.03]"
+                className="group rounded-xl border border-white/10 bg-black/30 p-5 transition-all duration-300 hover:border-cyan-400/40 hover:bg-cyan-400/[0.03] active:border-cyan-400/60 active:bg-cyan-400/[0.10]"
               >
                 <p className="text-xs uppercase tracking-widest text-gray-500">
                   {contact.label}
                 </p>
-                <p className="mt-3 text-sm font-medium text-white transition-colors hover:text-cyan-400">
+                <p className="mt-3 text-sm font-medium text-white transition-colors duration-300 group-hover:text-cyan-400 group-active:text-cyan-400">
                   {contact.value}
                 </p>
               </a>

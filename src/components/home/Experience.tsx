@@ -80,7 +80,7 @@ export default function Experience() {
               <div className="absolute -left-[5px] top-1 h-2.5 w-2.5 rounded-full bg-cyan-400 ring-4 ring-cyan-400/10" />
 
               {/* Experience Card */}
-              <div className="rounded-2xl border border-white/10 bg-white/[0.02] p-6 transition-all duration-300 hover:border-cyan-400/30 md:p-8">
+              <div className="group rounded-2xl border border-white/10 bg-white/[0.02] p-6 transition-all duration-300 hover:border-cyan-400/40 hover:bg-white/[0.04] active:border-cyan-400/60 active:bg-cyan-400/[0.06] md:p-8">
                 {/* Top */}
                 <div className="mb-6 flex flex-wrap items-center justify-between gap-3">
                   <span className="text-sm tracking-widest text-cyan-400">
@@ -93,7 +93,7 @@ export default function Experience() {
                 </div>
 
                 {/* Role & Company */}
-                <h3 className="text-xl font-semibold leading-8 text-white md:text-2xl">
+                <h3 className="text-xl font-semibold leading-8 text-white transition-colors duration-300 group-hover:text-cyan-400 group-active:text-cyan-400 md:text-2xl">
                   {experience.role}
                 </h3>
 
@@ -119,10 +119,12 @@ export default function Experience() {
                   {experience.responsibilities.map((item) => (
                     <div
                       key={item}
-                      className="flex gap-3 rounded-xl border border-white/5 bg-black/20 p-4"
+                      className="group/item flex gap-3 rounded-xl border border-white/5 bg-black/20 p-4 transition-all duration-300 hover:border-cyan-400/40 hover:bg-cyan-400/[0.05] active:border-cyan-400/60 active:bg-cyan-400/[0.10]"
                     >
                       <span className="mt-0.5 text-cyan-400">↗</span>
-                      <p className="text-sm leading-6 text-gray-400">{item}</p>
+                      <p className="text-sm leading-6 text-gray-400 transition-colors duration-300 group-hover/item:text-cyan-400 group-active/item:text-cyan-400">
+                        {item}
+                      </p>
                     </div>
                   ))}
                 </div>

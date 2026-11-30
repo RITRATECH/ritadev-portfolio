@@ -139,7 +139,7 @@ export default function Skills() {
             {[...marqueeSkills, ...marqueeSkills].map((skill, index) => (
               <span
                 key={`${skill}-${index}`}
-                className="inline-flex shrink-0 items-center gap-3 whitespace-nowrap text-sm font-medium tracking-widest text-gray-500 transition-colors hover:text-cyan-400"
+                className="inline-flex shrink-0 items-center gap-3 whitespace-nowrap text-sm font-medium tracking-widest text-gray-500 transition-colors hover:text-cyan-400 active:text-cyan-400"
               >
                 {skillIcons[skill as keyof typeof skillIcons] && (
                   <svg
@@ -166,19 +166,19 @@ export default function Skills() {
           {skillCategories.map((category) => (
             <div
               key={category.number}
-              className="group rounded-2xl border border-white/10 bg-white/[0.02] p-8 transition-all duration-300 hover:border-cyan-400/30 hover:bg-cyan-400/[0.02]"
+              className="group rounded-2xl border border-white/10 bg-white/[0.02] p-8 transition-all duration-300 hover:border-cyan-400/40 hover:bg-cyan-400/[0.02] active:border-cyan-400/60 active:bg-cyan-400/[0.06]"
             >
               <div className="mb-8 flex items-start justify-between">
                 <span className="text-sm tracking-widest text-cyan-400">
                   / {category.number}
                 </span>
 
-                <span className="text-gray-600 transition-colors group-hover:text-cyan-400">
+                <span className="text-gray-600 transition-colors group-hover:text-cyan-400 group-active:text-cyan-400">
                   ↗
                 </span>
               </div>
 
-              <h3 className="text-xl font-semibold text-white">
+              <h3 className="text-xl font-semibold text-white transition-colors duration-300 group-hover:text-cyan-400 group-active:text-cyan-400">
                 {category.title}
               </h3>
 
@@ -190,7 +190,7 @@ export default function Skills() {
                 {category.skills.map((skill) => (
                   <span
                     key={skill}
-                    className="inline-flex items-center gap-2 rounded-lg border border-white/10 bg-white/[0.03] px-3 py-2 text-xs text-gray-300 transition-colors hover:border-cyan-400/30 hover:text-cyan-400"
+                    className="inline-flex items-center gap-2 rounded-lg border border-white/10 bg-white/[0.03] px-3 py-2 text-xs text-gray-300 transition-all duration-300 hover:border-cyan-400/40 hover:text-cyan-400 active:border-cyan-400/60 active:bg-cyan-400/[0.10] active:text-cyan-400"
                   >
                     {skillIcons[skill as keyof typeof skillIcons] && (
                       <svg

@@ -3,6 +3,7 @@ import Hero from "@/components/home/Hero";
 import About from "@/components/home/About";
 import Skills from "@/components/home/Skills";
 import Projects from "@/components/projects/Projects";
+import Blog from "@/components/blog/Blog";
 import Achievements from "@/components/home/Achievements";
 import Experience from "@/components/home/Experience";
 import Services from "@/components/services/Services";
@@ -17,6 +18,7 @@ export default function Home() {
       <About />
       <Skills />
       <Projects />
+      <Blog />
       <Achievements />
       <Experience />
       <Services />

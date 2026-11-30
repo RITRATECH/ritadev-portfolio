@@ -100,7 +100,7 @@ export default function Projects() {
           {projects.map((project) => (
             <article
               key={project.number}
-              className="group rounded-2xl border border-white/10 bg-white/[0.02] p-7 transition-all duration-300 hover:border-cyan-400/30 md:p-10"
+              className="group rounded-2xl border border-white/10 bg-white/[0.02] p-7 transition-all duration-300 hover:border-cyan-400/40 hover:bg-white/[0.04] active:border-cyan-400/60 active:bg-cyan-400/[0.06] md:p-10"
             >
               <div className="flex flex-col gap-8 md:flex-row md:items-center">
                 {/* Project Thumbnail */}
@@ -128,7 +128,7 @@ export default function Projects() {
                     </span>
                   </div>
 
-                  <h3 className="text-2xl font-semibold text-white transition-colors group-hover:text-cyan-400 md:text-3xl">
+                  <h3 className="text-2xl font-semibold text-white transition-colors duration-300 group-hover:text-cyan-400 group-active:text-cyan-400 md:text-3xl">
                     {project.title}
                   </h3>
 
@@ -141,7 +141,7 @@ export default function Projects() {
                     {project.tech.map((tech) => (
                       <span
                         key={tech}
-                        className="rounded-lg bg-white/[0.05] px-3 py-2 text-xs text-gray-300"
+                        className="rounded-lg border border-transparent bg-white/[0.05] px-3 py-2 text-xs text-gray-300 transition-all duration-300 hover:border-cyan-400/40 hover:text-cyan-400 active:border-cyan-400/60 active:bg-cyan-400/[0.10] active:text-cyan-400"
                       >
                         {tech}
                       </span>
@@ -193,7 +193,7 @@ export default function Projects() {
                       href={project.github}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex items-center gap-3 rounded-full border border-white/10 px-5 py-3 text-sm font-medium text-white transition-all hover:border-cyan-400/40 hover:text-cyan-400"
+                      className="inline-flex items-center gap-3 rounded-full border border-white/10 px-5 py-3 text-sm font-medium text-white transition-all duration-300 hover:border-cyan-400/40 hover:bg-cyan-400/5 hover:text-cyan-400 active:border-cyan-400/60 active:bg-cyan-400/10 active:text-cyan-400"
                     >
                       View GitHub
                       <span className="transition-transform group-hover:-translate-y-1 group-hover:translate-x-1">

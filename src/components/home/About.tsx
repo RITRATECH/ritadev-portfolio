@@ -40,9 +40,9 @@ export default function About() {
 
           {/* Focus Areas */}
           <div className="grid gap-4 sm:grid-cols-2">
-            <div className="rounded-2xl border border-white/10 bg-white/[0.02] p-7 transition-all duration-300 hover:border-cyan-400/30">
+            <div className="group rounded-2xl border border-white/10 bg-white/[0.02] p-7 transition-all duration-300 hover:border-cyan-400/40 hover:bg-white/[0.04] active:border-cyan-400/60 active:bg-cyan-400/[0.06]">
               <div className="mb-5 text-2xl text-cyan-400">01</div>
-              <h3 className="text-lg font-semibold text-white">
+              <h3 className="text-2xl font-semibold text-white transition-colors group-hover:text-cyan-400 group-active:text-cyan-400">
                 Web Development
               </h3>
               <p className="mt-3 text-sm leading-7 text-gray-400">
@@ -51,9 +51,9 @@ export default function About() {
               </p>
             </div>
 
-            <div className="rounded-2xl border border-white/10 bg-white/[0.02] p-7 transition-all duration-300 hover:border-cyan-400/30">
+            <div className="group rounded-2xl border border-white/10 bg-white/[0.02] p-7 transition-all duration-300 hover:border-cyan-400/40 hover:bg-white/[0.04] active:border-cyan-400/60 active:bg-cyan-400/[0.06]">
               <div className="mb-5 text-2xl text-cyan-400">02</div>
-              <h3 className="text-lg font-semibold text-white">
+              <h3 className="text-2xl font-semibold text-white transition-colors group-hover:text-cyan-400 group-active:text-cyan-400">
                 Cybersecurity
               </h3>
               <p className="mt-3 text-sm leading-7 text-gray-400">
@@ -62,9 +62,9 @@ export default function About() {
               </p>
             </div>
 
-            <div className="rounded-2xl border border-white/10 bg-white/[0.02] p-7 transition-all duration-300 hover:border-cyan-400/30">
+            <div className="group rounded-2xl border border-white/10 bg-white/[0.02] p-7 transition-all duration-300 hover:border-cyan-400/40 hover:bg-white/[0.04] active:border-cyan-400/60 active:bg-cyan-400/[0.06]">
               <div className="mb-5 text-2xl text-cyan-400">03</div>
-              <h3 className="text-lg font-semibold text-white">
+              <h3 className="text-2xl font-semibold text-white transition-colors group-hover:text-cyan-400 group-active:text-cyan-400">
                 Research & Learning
               </h3>
               <p className="mt-3 text-sm leading-7 text-gray-400">
@@ -73,9 +73,9 @@ export default function About() {
               </p>
             </div>
 
-            <div className="rounded-2xl border border-white/10 bg-white/[0.02] p-7 transition-all duration-300 hover:border-cyan-400/30">
+            <div className="group rounded-2xl border border-white/10 bg-white/[0.02] p-7 transition-all duration-300 hover:border-cyan-400/40 hover:bg-white/[0.04] active:border-cyan-400/60 active:bg-cyan-400/[0.06]">
               <div className="mb-5 text-2xl text-cyan-400">04</div>
-              <h3 className="text-lg font-semibold text-white">
+              <h3 className="text-2xl font-semibold text-white transition-colors group-hover:text-cyan-400 group-active:text-cyan-400">
                 Problem Solving
               </h3>
               <p className="mt-3 text-sm leading-7 text-gray-400">

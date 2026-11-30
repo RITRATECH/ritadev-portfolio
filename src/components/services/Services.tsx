@@ -88,19 +88,19 @@ export default function Services() {
           {services.map((service) => (
             <article
               key={service.number}
-              className="group rounded-2xl border border-white/10 bg-white/[0.02] p-7 transition-all duration-300 hover:-translate-y-1 hover:border-cyan-400/30 hover:bg-cyan-400/[0.02]"
+              className="group rounded-2xl border border-white/10 bg-white/[0.02] p-7 transition-all duration-300 hover:-translate-y-1 hover:border-cyan-400/40 hover:bg-cyan-400/[0.02] active:border-cyan-400/60 active:bg-cyan-400/[0.06]"
             >
               <div className="mb-8 flex items-center justify-between">
                 <span className="text-sm tracking-widest text-cyan-400">
                   / {service.number}
                 </span>
 
-                <span className="text-gray-600 transition-colors group-hover:text-cyan-400">
+                <span className="text-gray-600 transition-colors duration-300 group-hover:text-cyan-400 group-active:text-cyan-400">
                   ↗
                 </span>
               </div>
 
-              <h3 className="text-xl font-semibold text-white">
+              <h3 className="text-xl font-semibold text-white transition-colors duration-300 group-hover:text-cyan-400 group-active:text-cyan-400">
                 {service.title}
               </h3>
 
@@ -117,7 +117,7 @@ export default function Services() {
                   {service.scope.map((item) => (
                     <span
                       key={item}
-                      className="rounded-lg border border-white/10 bg-white/[0.03] px-3 py-2 text-xs text-gray-300 transition-colors hover:border-cyan-400/30 hover:text-cyan-400"
+                      className="rounded-lg border border-white/10 bg-white/[0.03] px-3 py-2 text-xs text-gray-300 transition-all duration-300 hover:border-cyan-400/40 hover:text-cyan-400 active:border-cyan-400/60 active:bg-cyan-400/[0.10] active:text-cyan-400"
                     >
                       {item}
                     </span>
