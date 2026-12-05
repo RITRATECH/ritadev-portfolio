@@ -2,7 +2,7 @@ const contacts = [
   {
     label: "Email",
     value: "ritratech1@gmail.com",
-    href: "https://mail.google.com/mail/u/0/?tab=rm&ogbl#inbox",
+    href: "mailto:ritratech1@gmail.com",
   },
   {
     label: "GitHub",
@@ -63,6 +63,15 @@ export default function Contact() {
               className="inline-flex items-center gap-3 rounded-full bg-cyan-400 px-7 py-4 text-sm font-semibold text-black transition-all hover:bg-cyan-300"
             >
               Chat on WhatsApp
+              <span>↗</span>
+            </a>
+            <a
+              href="/documents/Rico-Saputra-CV.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="mt-4 inline-flex items-center gap-3 rounded-full border border-cyan-400/40 px-7 py-4 text-sm font-semibold text-cyan-400 transition-all duration-300 hover:bg-cyan-400/[0.10] active:bg-cyan-400/[0.20]"
+            >
+              View My Resume
               <span>↗</span>
             </a>
           </div>

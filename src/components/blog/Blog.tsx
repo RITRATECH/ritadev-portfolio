@@ -1,32 +1,5 @@
-const articles = [
-  {
-    number: "01",
-    category: "Cybersecurity",
-    title: "Understanding Web Application Security",
-    description:
-      "Exploring web application security concepts, vulnerability analysis, and secure development practices.",
-    date: "Research & Learning",
-    readTime: "Security",
-  },
-  {
-    number: "02",
-    category: "Digital Forensics",
-    title: "Digital Forensics Investigation",
-    description:
-      "Exploring digital evidence acquisition, forensic analysis, and investigation methodologies.",
-    date: "Research & Learning",
-    readTime: "Forensics",
-  },
-  {
-    number: "03",
-    category: "Linux & Systems",
-    title: "Linux System Administration",
-    description:
-      "Exploring Linux environments, system configuration, infrastructure, and command-line tools.",
-    date: "Technical Notes",
-    readTime: "Systems",
-  },
-];
+import Link from "next/link";
+import { articles } from "@/data/blog";
 
 export default function Blog() {
   return (
@@ -51,9 +24,10 @@ export default function Blog() {
         {/* Articles */}
         <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
           {articles.map((article) => (
-            <article
+            <Link
+              href={`/blog/${article.slug}`}
               key={article.number}
-              className="group rounded-2xl border border-white/10 bg-white/[0.02] p-7 transition-all duration-300 hover:border-cyan-400/40 hover:bg-white/[0.04] active:border-cyan-400/60 active:bg-cyan-400/[0.06]"
+              className="group block rounded-2xl border border-white/10 bg-white/[0.02] p-7 transition-all duration-300 hover:border-cyan-400/40 hover:bg-white/[0.04] active:border-cyan-400/60 active:bg-cyan-400/[0.06]"
             >
               <div className="mb-8 flex items-center justify-between">
                 <span className="text-sm tracking-widest text-cyan-400">
@@ -66,11 +40,11 @@ export default function Blog() {
               </div>
 
               <h3 className="text-2xl font-semibold text-white transition-colors group-hover:text-cyan-400 group-active:text-cyan-400">
-                {article.title}
+                {article.title.en}
               </h3>
 
               <p className="mt-4 text-sm leading-7 text-gray-400">
-                {article.description}
+                {article.description.en}
               </p>
 
               <div className="mt-8 flex items-center justify-between border-t border-white/10 pt-5">
@@ -80,7 +54,7 @@ export default function Blog() {
                   {article.readTime}
                 </span>
               </div>
-            </article>
+            </Link>
           ))}
         </div>
       </div>
