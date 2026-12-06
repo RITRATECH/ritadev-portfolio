@@ -109,3 +109,10 @@ body {
 .animate-marquee:hover {
   animation-play-state: paused;
 }
+/* Mobile Performance Optimization */
+@media (max-width: 767px) {
+  body {
+    animation: none;
+    background-attachment: scroll;
+  }
+}
