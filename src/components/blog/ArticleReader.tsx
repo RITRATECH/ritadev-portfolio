@@ -21,7 +21,10 @@ export default function ArticleReader({ article }: ArticleReaderProps) {
           href="/#blog"
           className="inline-flex items-center gap-2 text-sm text-gray-400 transition-colors hover:text-cyan-400"
         >
-          ← Back to Blog
+          <span className="transition-transform duration-300 group-hover:-translate-x-1">
+            ←
+          </span>
+          Back to Blog
         </Link>
 
         {/* Article Header */}
@@ -52,10 +55,10 @@ export default function ArticleReader({ article }: ArticleReaderProps) {
           <div className="flex gap-2">
             <button
               onClick={() => setLanguage("en")}
-              className={`rounded-full border px-4 py-2 text-xs font-medium transition-all ${
+              className={`rounded-full border px-4 py-2 text-xs font-medium transition-all duration-300 hover:-translate-y-0.5 active:translate-y-0 ${
                 language === "en"
-                  ? "border-cyan-400 bg-cyan-400/10 text-cyan-400"
-                  : "border-white/10 text-gray-400 hover:border-cyan-400/40"
+                  ? "border-cyan-400 bg-cyan-400/10 text-cyan-400 shadow-[0_0_18px_rgba(34,211,238,0.10)]"
+                  : "border-white/10 text-gray-400 hover:border-cyan-400/50 hover:bg-cyan-400/[0.05] hover:text-cyan-400"
               }`}
             >
               English
@@ -63,10 +66,10 @@ export default function ArticleReader({ article }: ArticleReaderProps) {
 
             <button
               onClick={() => setLanguage("id")}
-              className={`rounded-full border px-4 py-2 text-xs font-medium transition-all ${
+              className={`rounded-full border px-4 py-2 text-xs font-medium transition-all duration-300 hover:-translate-y-0.5 active:translate-y-0 ${
                 language === "id"
-                  ? "border-cyan-400 bg-cyan-400/10 text-cyan-400"
-                  : "border-white/10 text-gray-400 hover:border-cyan-400/40"
+                  ? "border-cyan-400 bg-cyan-400/10 text-cyan-400 shadow-[0_0_18px_rgba(34,211,238,0.10)]"
+                  : "border-white/10 text-gray-400 hover:border-cyan-400/50 hover:bg-cyan-400/[0.05] hover:text-cyan-400"
               }`}
             >
               Indonesia
@@ -117,9 +120,12 @@ export default function ArticleReader({ article }: ArticleReaderProps) {
         <div className="border-t border-white/10 pt-8">
           <Link
             href="/#blog"
-            className="inline-flex items-center gap-2 text-sm font-medium text-cyan-400 transition-colors hover:text-cyan-300"
+            className="group inline-flex items-center gap-2 text-sm text-gray-400 transition-all duration-300 hover:translate-x-1 hover:text-cyan-400"
           >
-            ← Explore More Articles
+            <span className="transition-transform duration-300 group-hover:-translate-x-1">
+              ←
+            </span>
+            Explore More Articles
           </Link>
         </div>
       </div>
